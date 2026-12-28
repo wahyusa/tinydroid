@@ -1,3 +1,9 @@
+> [!CAUTION]
+> **Fork Network Notice:** This repository is an independent copy of [zhinea/tinydroid](https://github.com/zhinea/tinydroid). Because the original creator made the upstream repository private, GitHub reassigned its upstream fork network association, so the `forked from` label may point to another repository. This does not indicate that this repository intentionally changed ownership or origin.
+>
+> - **Security Warning:** Make sure **not** to clone or use unverified or potentially malicious forks listed in the reassigned fork network ([network graph](https://github.com/wahyusa/tinydroid/network) · [network members](https://github.com/wahyusa/tinydroid/network/members)).
+> - **Unmodified Snapshot:** This repository itself only modifies `README.md` to add this notice—all source code remains untouched from the original `zhinea/tinydroid` commit (`03dd0358`).
+
 <p align="center">
   <img src="assets/banner.svg" alt="Tinydroid: an entire Android emulator in 50 MB of RAM" width="100%">
 </p>
